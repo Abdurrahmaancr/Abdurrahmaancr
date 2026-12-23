@@ -1,10 +1,11 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=180&section=header&text=Abdurrahman%20%C3%87eri&fontSize=58&fontColor=FFFFFF&animation=scaleIn&fontAlignY=40&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20AI-Assisted%20Workflows&descAlignY=66&descColor=CBD5E1" width="100%" alt="Abdurrahman Çeri Banner" />
+  <!-- En garantili yöntem: Repoya assets/banner.svg veya banner.png koyup aşağıyı ./assets/banner.svg yap -->
+  <img src="https://raw.githubusercontent.com/abdurrahmaancr/abdurrahmaancr/main/assets/banner.svg" width="100%" alt="Abdurrahman Çeri Banner" />
 
   <h3>
     <a href="https://git.io/typing-svg">
-      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=21&pause=1100&color=00FFD1&center=true&vCenter=true&width=640&lines=Flutter+%26+Next.js+Developer;AI-Assisted+Workflows+(Cursor%2C+Codex%2C+Antigravity);Cybersecurity+%26+CTF+Practitioner;Based+in+Mersin+%2F+Gaziantep%2C+T%C3%BCrkiye" alt="Typing SVG" />
+      <img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&pause=1100&color=00FFD1&center=true&vCenter=true&width=520&lines=Flutter+%26+Next.js+Developer;AI-Assisted+Workflows;Cybersecurity+%26+CTF;Mersin+%2F+Gaziantep" alt="Typing SVG" />
     </a>
   </h3>
 
