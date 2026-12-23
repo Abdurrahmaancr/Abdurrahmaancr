@@ -1,7 +1,7 @@
 <div align="center">
 
-  <!-- En garantili yöntem: Repoya assets/banner.svg veya banner.png koyup aşağıyı ./assets/banner.svg yap -->
-  <img src="https://raw.githubusercontent.com/abdurrahmaancr/abdurrahmaancr/main/assets/banner.svg" width="100%" alt="Abdurrahman Çeri Banner" />
+# Abdurrahman Çeri
+**Mobile & Web Developer** • *Flutter, Next.js & AI-Assisted Workflows*
 
   <h3>
     <a href="https://git.io/typing-svg">
