@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=05080D&customColorList=2,6,12&height=195&section=header&text=Abdurrahman%20Çeri&fontSize=64&fontColor=00FFD1&animation=fadeIn&fontAlignY=36&desc=AI-Augmented%20Software%20Developer%20%7C%20Mobile%20%26%20Web%20Engineer&descAlignY=58&descColor=94A3B8" width="100%" alt="Abdurrahman Çeri Banner"/>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,11,20&height=180&section=header&text=Abdurrahman%20%C3%87eri&fontSize=58&fontColor=FFFFFF&animation=scaleIn&fontAlignY=40&desc=Mobile%20%26%20Web%20Developer%20%E2%80%A2%20AI-Assisted%20Workflows&descAlignY=66&descColor=CBD5E1" width="100%" alt="Abdurrahman Çeri Banner" />
 
   <h3>
     <a href="https://git.io/typing-svg">
@@ -12,16 +12,16 @@
     <em>"Kod yazmak mühendislik ve estetik; yapay zeka ise hızı belirleyen çarpan."</em>
   </p>
 
-  <a href="https://www.linkedin.com/in/abdurrahmanceri" target="_blank">
+  <a href="https://www.linkedin.com/in/abdurrahmanceri">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:abdurrahmaancerii@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://www.webmagazan.com" target="_blank">
+  <a href="https://www.webmagazan.com">
     <img src="https://img.shields.io/badge/Webmagazan-00BFA5?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Webmagazan" />
   </a>
-  <a href="https://rosedelunesoft.com" target="_blank">
+  <a href="https://rosedelunesoft.com">
     <img src="https://img.shields.io/badge/Portfolio-0F172A?style=for-the-badge&logo=vercel&logoColor=00FFD1" alt="Portfolio" />
   </a>
 
@@ -44,10 +44,8 @@ Merhaba, ben **Abdurrahman Çeri**. Mobil uygulamalar, modern web platformları 
 
 | Proje | Özet | Teknoloji | Durum |
 | :--- | :--- | :--- | :--- |
-| **Rotadaş** | Kampüs güzergahlarına odaklanan, `.edu.tr` doğrulamalı öğrenci araç paylaşım uygulaması | Flutter, Firebase | Aktif Geliştirme |
-| **Webmagazan & Rosedelunesoft** | İşletmeler için web vitrini, QR menü ve SEO odaklı dijital çözüm platformları | Next.js, React, Tailwind | Yayında |
-| **Privee** | Çocuk çevrimiçi güvenliği için tarayıcı eklentisi ve masaüstü araç paketi *(WEB26 Hackathon 2.'liği)* | Python, Extension API | Tamamlandı |
-| **MotiveX / Vesîle / Tutulma** | Görev, odaklanma, sayaç ve üretkenlik odaklı mobil uygulama serisi | Flutter, Dart, Firebase | Arşivlendi / Donduruldu |
+| **MotiveX** | Görev, odaklanma, Pomodoro ve harcama takibi odaklı mobil uygulama | Flutter, Dart, Firebase | Arşivlendi / Donduruldu |
+| **Webmagazan & Rosedelunesoft** | İşletmeler için web vitrini, QR menü ve SEO odaklı dijital çözüm siteleri | Next.js, React, Tailwind | Yayında |
 
 ---
 
